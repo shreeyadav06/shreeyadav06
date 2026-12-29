@@ -12,7 +12,7 @@
 ##  Featured Projects:
 - **[SeatSathi](https://github.com/shreeyadav06/SeatSathi-)** — AI-powered Admission Counselor for KCET built with React & TypeScript
 - **[Smart-Waste-Sorter](https://github.com/shlokbshetty/Smart-Waste-Sorter)** — Computer vision-powered IoT system for automatic waste classification
-- **[Circuit Simulator](https://github.com/supersam300/gemini-hackathoinf)** — Web-based circuit simulator & IDE similar to Wokwi
+- **[SimuIDE](https://github.com/shlokbshetty/SIMUIDE_LEARN)** — Interactive browser-based Arduino circuit simulator, 30-lesson electronics curriculum, and AI lab tutor
 - **[SecondHandCarMarketplace](https://github.com/shreeyadav06/SecondHandCarMarketplace)** — Full-stack web development project with HTML, CSS & JavaScript
 
 ##  Socials:
